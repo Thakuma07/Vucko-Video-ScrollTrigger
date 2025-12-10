@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vucko ScrollTrigger Rebuild | thakuma.dev</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <a href="#">thakuma.dev</a>
+    </div>
+    <div class="links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Videos</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Vucko</h1>
+    <div class="hero-copy">
+        <p>One follow, endless web design.</p>
+        <p>(Scroll)</p>
+    </div>
+</section>
+
+<section class="intro">
+
+    <div class="video-container-desktop">
+        <div class="video-preview">
+            <div class="video-wrapper">
+                <video
+                    src="./assets/video.mp4"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="auto"
+                ></video>
+            </div>
+        </div>
+
+        <div class="video-title">
+            <p>PRO Showreel</p>
+            <p>2025-2026</p>
+        </div>
+    </div>
+
+    <div class="video-container-moblie">
+        <div class="video-preview">
+            <div class="video-wrapper">
+                <iframe
+                    src="https://player.vimeo.com/video/1144264878?autoplay=1&muted=1&loop=1&background=1&autopause=0"
+                    frameborder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    title="vucko-video"
+                ></iframe>
+            </div>
+        </div>
+
+        <div class="video-title">
+            <p>PRO Showreel</p>
+            <p>2025-2026</p>
+        </div>
+    </div>
+
+</section>
+
+<section class="outro">
+    <p>Delve into coding without clutter.</p>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.6/bundled/lenis.min.js"></script>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
